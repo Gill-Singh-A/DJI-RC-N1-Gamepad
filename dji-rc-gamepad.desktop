@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=DJI RC N1 Gamepad
+Comment=Use the DJI RC N1 drone controller as a gamepad / keyboard / mouse
+Exec=/home/kaptaan/Gaming/dji-rc-gamepad/launch.sh
+Icon=input-gaming
+Terminal=false
+Categories=Game;Utility;

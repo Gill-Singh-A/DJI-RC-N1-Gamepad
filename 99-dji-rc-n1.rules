@@ -1,0 +1,2 @@
+# DJI RC N1 (2ca3:1020): stop ModemManager from probing its serial ports
+ATTRS{idVendor}=="2ca3", ATTRS{idProduct}=="1020", ENV{ID_MM_DEVICE_IGNORE}="1"
