@@ -1,0 +1,8 @@
+{
+  "description": "Standard pad: sticks as sticks, wheel = RT (up) / LT (down). Watch Dogs 2, most Proton games.",
+  "mappings": {
+    "LX": {"target": "ls_x"}, "LY": {"target": "ls_y"},
+    "RX": {"target": "rs_x"}, "RY": {"target": "rs_y"},
+    "WHEEL": {"target": "triggers", "deadzone": 0.08}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "description": "ETS2 / Forza: left stick X steers, left stick Y = look up/down, right stick up = throttle (RT), down = brake (LT), right stick X = look left/right, wheel up = Shift, wheel down = Space (handbrake).",
+  "mappings": {
+    "LX": {
+      "target": "ls_x",
+      "deadzone": 0.03,
+      "curve": 1.4
+    },
+    "LY": {
+      "target": "rs_y",
+      "deadzone": 0.08
+    },
+    "RX": {
+      "target": "rs_x"
+    },
+    "RY": {
+      "target": "triggers",
+      "deadzone": 0.04
+    },
+    "WHEEL": {
+      "target": "keys",
+      "key_pos": "KEY_LEFTSHIFT",
+      "key_neg": "KEY_SPACE",
+      "threshold": 0.4,
+      "deadzone": 0.05
+    }
+  },
+  "snap": {
+    "L": 15,
+    "R": 40
+  }
+}

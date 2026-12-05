@@ -1,0 +1,10 @@
+{
+  "description": "Minecraft without mods: left stick = WASD, right stick = mouse look, wheel = hotbar scroll.",
+  "mappings": {
+    "LX": {"target": "keys", "key_pos": "KEY_D", "key_neg": "KEY_A", "threshold": 0.45},
+    "LY": {"target": "keys", "key_pos": "KEY_W", "key_neg": "KEY_S", "threshold": 0.45},
+    "RX": {"target": "mouse_x", "speed": 900, "curve": 1.6, "deadzone": 0.04},
+    "RY": {"target": "mouse_y", "speed": 650, "curve": 1.6, "deadzone": 0.04},
+    "WHEEL": {"target": "scroll", "invert": true, "threshold": 0.4}
+  }
+}
